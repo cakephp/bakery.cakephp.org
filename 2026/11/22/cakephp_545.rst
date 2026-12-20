@@ -10,7 +10,7 @@ in the future as they are assigned CVE numbers.
 Bugfixes
 --------
 
-You can expect the following changes in 5.4.4. See the `changelog
+You can expect the following changes in 5.4.5. See the `changelog
 <https://github.com/cakephp/cakephp/compare/5.4.4...5.4.5>`_ for every commit.
 
 * Improved API docs, and assertions in tests.
@@ -45,7 +45,7 @@ In 4.6.7 you the following changes were made. See the
 * ``MultiCheckboxWidget`` and ``FormHelper::control()`` now HTML escape the option
   group names of select inputs rendered as multiple checkboxes.
 
-Contributors to 5.4.4
+Contributors to 5.4.5
 ----------------------
 
 Thank you to all the contributors that submitted a pull request:

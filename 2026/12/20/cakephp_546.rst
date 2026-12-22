@@ -41,8 +41,7 @@ You can expect the following changes in 5.4.6. See the `changelog
 * ``Collection::takeLast()`` now preserves keys.
 * ``Validation::ipOrRange()`` now rejects fractional values in CIDR ranges.
 
-In 4.6.8 the following changes were made. See the
-`changelog<https://github.com/cakephp/cakephp/4.6.7..4.6.8>`_ for every commit.
+In 4.6.8 the following changes were made. See the `changelog<https://github.com/cakephp/cakephp/4.6.7..4.6.8>`_ for every commit.
 
 * Fix ``accessibleFields`` not being correctly applied to belongsToMany associations.
 * Fix potential ``TypeError`` in ``ServerRequest::clientIp()`` when reading incorrectly formed ``x-forwarded-for`` headers.
